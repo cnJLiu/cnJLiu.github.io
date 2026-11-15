@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <span class='anchor' id='about-me'></span>
-I received my PhD at the [National Engineering Research Center of Robot Visual Perception and Control Technology](http://robot.hnu.edu.cn/) of [Hunan University](https://www.hnu.edu.cn/), supervised by [Prof. Wei Sun](https://baike.baidu.com/item/%E5%AD%99%E7%82%9C/241837) and [Prof. Yaonan Wang](https://baike.baidu.com/item/%E7%8E%8B%E8%80%80%E5%8D%97/13478272?fromModule=lemma_search-box). From Aug. 2023 to Sep. 2024, I was a Visiting PhD Student at the Machine Intelligence Group of the [University of Western Australia](https://www.uwa.edu.au/), supervised by [Prof. Ajmal Mian](https://ajmalsaeed.net/). I also work closely with [Prof. Nicu Sebe](https://scholar.google.it/citations?user=stFCYOAAAAAJ&hl=en&oi=ao) and [Prof. Hossein Rahmani](https://sites.google.com/view/rahmaniatlu/).
+I received my PhD at the [National Engineering Research Center of Robot Visual Perception and Control Technology](http://robot.hnu.edu.cn/) of [Hunan University](https://www.hnu.edu.cn/), supervised by [Prof. Wei Sun](https://baike.baidu.com/item/%E5%AD%99%E7%82%9C/241837) and [Prof. Yaonan Wang](https://baike.baidu.com/item/%E7%8E%8B%E8%80%80%E5%8D%97/13478272?fromModule=lemma_search-box). From Aug. 2023 to Sep. 2024, I was a Joint PhD Student at the Machine Intelligence Group of the [University of Western Australia](https://www.uwa.edu.au/), supervised by [Prof. Ajmal Mian](https://ajmalsaeed.net/). I also work closely with [Prof. Nicu Sebe](https://scholar.google.it/citations?user=stFCYOAAAAAJ&hl=en&oi=ao) and [Prof. Hossein Rahmani](https://sites.google.com/view/rahmaniatlu/).
 
 My PhD research focuses on 3D machine vision and its applications for robotic manipulation. Subsequent research focuses include generalizable robotic multimodal perception, navigation, and manipulation. I was motivated to pursue this research by my passion for enabling robots to work in physical space. [*If you have excellent research for collaboration, feel free to get in touch!*](mailto:jianliu666.cn@gmail.com)
 
@@ -135,12 +135,14 @@ I serve as a reviewer for more than 30 journals/conferences, mainly including:
 - IEEE Transactions on Instrumentation and Measurement
 - IEEE Robotics and Automation Letters
 - ACM Computing Surveys
-- Annual Conference on Neural Information Processing Systems (NeurIPS)
-- International Conference on Learning Representations (ICLR)
-- IEEE/CVF International Conference on Computer Vision (ICCV)
-- AAAI Conference on Artificial Intelligence (AAAI)
+- Robotics: Science and Systems (RSS)
 - IEEE International Conference on Robotics and Automation (ICRA)
 - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+- Annual Conference on Neural Information Processing Systems (NeurIPS)
+- International Conference on Learning Representations (ICLR)
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+- IEEE/CVF International Conference on Computer Vision (ICCV)
+- AAAI Conference on Artificial Intelligence (AAAI)
 
 <!-- # 📖 Educations
 - *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
